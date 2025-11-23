@@ -1,0 +1,32 @@
+{
+  "name": "retail-rendevous",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A modern marketplace connecting local shops with their communities",
+  "author": "Penta Uno Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.22",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.1",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.4"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.84.0",
+    "@types/bcryptjs": "^2.4.6",
+    "bcryptjs": "^3.0.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
